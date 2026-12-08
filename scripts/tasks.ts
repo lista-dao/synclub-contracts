@@ -101,7 +101,7 @@ export async function validateUpgrade(
   newContractName: string
 ) {
   const OldContract = await hre.ethers.getContractFactory(oldContractName);
-  const NewContract = await hre.ethers.getContractFactory(oldContractName);
+  const NewContract = await hre.ethers.getContractFactory(newContractName);
 
   console.log(
     `Checking whether ${newContractName} is compatible with ${oldContractName}`
